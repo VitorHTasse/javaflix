@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <script src="filmes.js" defer></script>
+    <link rel="stylesheet" href="./filmes.css">
+</head>
+<body>
+    <div class="header">
+        <div class="user-mascote">
+            <img class="mascote" src="../imagens/mascote.png" alt="Mascote">
+            <div class="user-name">
+                <p id="userName">Nome do Usuário</p>
+            </div>
+        </div>
+        <div id="title"><p>JavaFlix</p></div>
+        <input type="text" id="search-input" class="search-input" placeholder="Pesquisar...">
+    </div>
+
+    <div class="itemDestaque" id="itemDestaque">
+    </div>
+<div id="modal" style="display: none;">
+    <div id="modal-content">
+        <span id="close-modal" style="cursor: pointer;">&times;</span>
+        <img id="modal-img" src="" alt="Imagem da mídia">
+        <h3 id="modal-titulo"></h3>
+        <p><strong>Descrição:</strong> <span id="modal-desc"></span></p>
+        <p><strong>Faixa Etária:</strong> <span id="modal-faixa-etaria"></span></p>
+        <a id="modal-link" href="" target="_blank">
+        </a>
+    </div>
+</div>
+
+    <div>
+        <div id="carrossel-favoritas" class="carrossel-images">
+            
+        </div> <br>
+
+    </div>
+
+    <div class="carrossel">
+        <div class="carrossel-images" id="carrossel">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 JavaFlix. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

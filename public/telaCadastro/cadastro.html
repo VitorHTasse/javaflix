@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="./cadastro.css">
+</head>
+<body>
+    <div class="header">
+        <div><img class="mascote" src="/lp-streaming/public/imagens/mascote.png"></div>
+        <div id="title"><p>JavaFlix</p></div>
+    </div>
+
+    <div id="Principal">
+        <h1>Cadastre-se!</h1>
+        <label>Nome: <input id="nome" type="text" placeholder="usuário" required></label><br>
+        <label>CPF: <input id="cpf" type="text" placeholder="cpf" required></label><br>
+        <label>E-mail: <input id="email" type="email" placeholder="email" required></label><br>
+        <label>Número de Telefone: <input id="numeroTelefone" type="tel" placeholder="telefone" required></label><br>
+        <div class="password-container">
+            <label>Senha: <input type="password" id="senha" placeholder="digite sua senha" required> </label>
+            <span classs="toggle-password" id="togglePassword">👁️</span>
+        </div> <br>
+        <div class="password-container">
+            <label>Confirmar Senha: <input type="password" id="confirmasenha" placeholder="confirme sua senha (opcional)"> </label>
+        </div> <br>
+        <button onclick="adicionarCliente()">Efetuar Cadastro</button>
+        <h3 class="mensagem"></h3>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 JavaFlix. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="./cadastro.js"></script>
+</body>
+</html>

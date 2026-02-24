@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./cadastroMidia.js" defer></script>
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="./cadastroMidia.css">
+</head>
+<body>
+    <div class="header">
+        <div><img class="mascote" src="/lp-streaming/public/imagens/mascote.png"></div>
+        <div id="title"><p>JavaFlix</p></div>
+    </div>
+
+    <div id="Principal">
+        <h1>Cadastrar Midia!</h1>
+        <label>Titulo: <input id="titulo" type="text" placeholder="Titulo da obra" required></label><br>
+        <label>Descrição <input id="desc" type="text" placeholder="Descrição" required></label><br>
+        <label>Link:<input id="link" type="text" placeholder="Link da midia" required></label>
+        <label>Faixa Etária<input id="faixaEtaria" type="text" placeholder="Faixa Etária" required></label><br>
+        <label>Capa<input id="capa" type="file" required></label><br>
+        <div class="password-container">
+            <br>
+        <button onclick="adicionarMidia()">Efetuar Cadastro</button>
+        <h3 class="mensagem"></h3>
+    </div>
+</body>
+</html>

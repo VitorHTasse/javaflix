@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <div class="header">
+        <div><img class="mascote" src="../imagens/mascote.png"></div>
+        <div id="title"><p>JavaFlix</p></div>
+    </div>
+
+    <div id="Principal">
+        <h1>Acesse o Sistema!</h1>
+        <label>Login: <input id="cpf" type="text" placeholder="cpf" required></label><br>
+        <div class="password-container">
+            <label>Senha: <input type="password" id="senha" placeholder="digite sua senha" required> </label>
+            <span class="toggle-password" id="togglePassword">👁️</span>
+        </div> <br>
+        <button onclick="validarCliente()">Efetuar Login</button>
+        <h3 id="mensagem"></h3>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 JavaFlix. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="./login.js"></script>
+</body>
+</html>
